@@ -35,7 +35,7 @@ jobs:
           set -e
           mkdir _publish
           # Ship only the public site, not local preview artifacts or tooling.
-          cp index.html CNAME LICENSE.md _publish/
+          cp index.html CNAME LICENSE.md robots.txt sitemap.xml llms.txt _publish/
           cp -R css images js _publish/
 
           # Optional: ensure Pages niceties

@@ -1,0 +1,25 @@
+# Kyle Reddoch — Solo Founder and Developer
+
+> Kyle Reddoch, also known as CybersecKyle, is the solo founder of RelayByte, an independent developer, and a cybersecurity and IT professional in Amarillo, Texas. This is his official profile and links page.
+
+RelayByte is Kyle's independent software studio. CybersecKyle is his personal website for writing about cybersecurity, technology, and life. His profile connects these identities with his public social accounts.
+
+## Official websites
+
+- [Kyle's profile and links](https://profile.kylereddoch.me/): Personal introduction, current projects, social accounts, and ways to support his work.
+- [CybersecKyle](https://www.kylereddoch.me/): Kyle's writing about cybersecurity, IT, technology, and life.
+- [RelayByte](https://relaybyte.dev/): Kyle's independent software studio.
+- [RelayByte app catalog](https://relaybyte.dev/apps/): Current apps and tools, with links to their official websites. Consult the individual product websites for current availability, features, pricing, and support.
+- [Kyle's uses page](https://kylereddoch.me/uses): The gear and software behind his work.
+
+## Official social profiles
+
+- [X](https://x.com/thecyberseckyle): @thecyberseckyle.
+- [GitHub](https://github.com/kylereddoch): Kyle's code and open-source projects.
+- [Mastodon](https://infosec.exchange/@cyberseckyle): @cyberseckyle@infosec.exchange.
+- [LinkedIn](https://www.linkedin.com/in/kylereddoch/): Kyle's professional profile.
+
+## Site discovery
+
+- [Sitemap](https://profile.kylereddoch.me/sitemap.xml): Canonical page on this profile site.
+- [Crawler policy](https://profile.kylereddoch.me/robots.txt): Crawl access for this profile site.
