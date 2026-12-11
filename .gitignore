@@ -1,3 +1,7 @@
 .DS_Store
 .idea
 .devcontainer
+output/
+.playwright-cli/
+js/widget-config.js
+__pycache__/

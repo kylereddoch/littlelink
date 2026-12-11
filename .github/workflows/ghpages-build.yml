@@ -24,17 +24,19 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Configure browser widgets
+        run: python3 scripts/configure-widgets.py
+        env:
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
+
       - name: Prepare publish directory
         run: |
           set -e
           mkdir _publish
-          # Copy everything from root except what we don't want to deploy
-          rsync -av \
-            --exclude '.git' \
-            --exclude '.github' \
-            --exclude 'README.md' \
-            --exclude 'LICENSE' \
-            ./ _publish/
+          # Ship only the public site, not local preview artifacts or tooling.
+          cp index.html CNAME LICENSE.md _publish/
+          cp -R css images js _publish/
 
           # Optional: ensure Pages niceties
           touch _publish/.nojekyll
